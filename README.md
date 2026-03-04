@@ -119,10 +119,10 @@ pip install pyspark matplotlib pandas
 
 ```bash
 # Launch Jupyter
-jupyter notebook TP2_Regression.ipynb
+jupyter notebook Insurance Charges Prediction — PySpark ML Pipeline.ipynb
 
 # Or run with spark-submit
-spark-submit tp2_regression.py
+spark-submit Insurance Charges Prediction — PySpark ML Pipeline.py
 ```
 
 ---
@@ -130,7 +130,7 @@ spark-submit tp2_regression.py
 ## 📁 Project Structure
 
 ```
-├── TP2_Regression.ipynb   # Main notebook (full pipeline)
+├── Insurance Charges Prediction — PySpark ML Pipeline.ipynb   # Main notebook (full pipeline)
 ├── insurance.csv          # Dataset
 └── README.md
 ```
